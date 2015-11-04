@@ -21,4 +21,4 @@
  - cd OaktonChess
  - You should now see a blue [master] next to the folder name
 - Tell Jarett your username (if you are not currently a collaborator)
-- Go to Git Workflow
+- Go to [Git Workflow](https://github.com/Abnormal-Jester/OaktonChess/wiki/Git-Usage)
