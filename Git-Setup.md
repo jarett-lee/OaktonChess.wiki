@@ -8,7 +8,7 @@
  - git config --global user.name "John Doe"
  - git config --global user.email johndoe@example.com
 - Navigate to the folder by using cd:
- - cd C:
+ - cd C:/
  - cd FolderName
  - cd C:/FolderName/etc/
 - If you get lost, use
